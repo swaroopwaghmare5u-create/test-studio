@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en" data-theme="wonder">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111114" />
+    <meta
+      name="description"
+      content="Aether is an independent creative studio building thoughtful digital experiences and distinctive brands."
+    />
+    <title>Aether Studio — Make room for wonder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Ambient layers -->
+    <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
+    <div class="cursor-aura" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+      <a class="brand magnetic" href="#home" aria-label="Aether Studio home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>aether<span class="brand-light">studio</span></span>
+      </a>
+
+      <div class="header-controls">
+        <button
+          class="mood-switcher"
+          type="button"
+          id="mood-switcher"
+          aria-label="Switch studio color mood"
+          title="Switch ambient palette"
+        >
+          <span class="mood-dot" aria-hidden="true"></span>
+          <span class="mood-label">Wonder</span>
+        </button>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span class="sr-only">Toggle navigation</span>
+        </button>
+      </div>
+
+      <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#studio">Studio</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#process">Rhythm</a>
+        <button class="nav-contact magnetic" type="button" data-open-inquiry>
+          Let’s talk <span aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <div class="hero-eyebrow-row hero-enter" style="--delay: 0ms">
+            <p class="eyebrow hero-eyebrow">
+              <span class="status-dot"></span> Independent creative studio · Est. 2018
+            </p>
+            <button class="eyebrow-pill" type="button" id="availability-btn">
+              <span>Q1 Slots Open</span>
+              <span aria-hidden="true">✦</span>
+            </button>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line-inner hero-enter" style="--delay: 90ms">Make room</span></span>
+            <span class="line-wrap">
+              <span class="line-inner hero-enter" style="--delay: 180ms">
+                for <span class="serif-word">wonder<span class="word-period">.</span></span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-description hero-enter" style="--delay: 270ms">
+            We bring brave ideas to life through thoughtful design, expressive identities, and digital experiences that feel a little bit magical.
+          </p>
+
+          <div class="hero-actions hero-enter" style="--delay: 350ms">
+            <a class="button button-primary magnetic" href="#work">
+              <span>Explore our work</span>
+              <span class="btn-icon" aria-hidden="true">↘</span>
+            </a>
+            <button class="button button-glass magnetic" type="button" id="open-reel-btn">
+              <span class="play-badge" aria-hidden="true">▶</span>
+              <span>Play studio reel</span>
+            </button>
+            <a class="text-link" href="#studio">Get to know us <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="hero-footnote hero-enter" style="--delay: 430ms">
+            <div class="avatar-stack" role="group" aria-label="Meet the studio crew">
+              <button type="button" class="avatar-btn is-active" data-member="aria" aria-label="Aria, Creative Director">A</button>
+              <button type="button" class="avatar-btn" data-member="mateo" aria-label="Mateo, Design Lead">M</button>
+              <button type="button" class="avatar-btn" data-member="juno" aria-label="Juno, Creative Technologist">J</button>
+              <button type="button" class="avatar-btn" data-member="friends" aria-label="Extended collective">+</button>
+            </div>
+            <div class="footnote-copy">
+              <p id="member-bio"><strong>Aria Chen</strong> · Creative Director &amp; founder</p>
+              <span>Tap an initial to meet the team</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art hero-enter" style="--delay: 220ms" aria-label="Interactive sculptural artwork">
+          <div class="art-glow"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+
+          <button
+            class="art-object"
+            type="button"
+            id="hero-sculpture"
+            aria-label="Cycle sculptural mood"
+            title="Click to morph sculpture"
+          >
+            <span class="art-ribbon"></span>
+            <span class="art-core"></span>
+            <span class="art-pulse-ring"></span>
+          </button>
+
+          <button class="float-label label-top" type="button" id="cycle-art-btn">
+            <span id="art-counter">01 / 04</span>
+            <span id="art-caption">Ideas in motion</span>
+            <span class="label-chip" aria-hidden="true">↻</span>
+          </button>
+
+          <button class="float-label label-bottom" type="button" data-open-reel>
+            <span class="tiny-star">✳</span> Curiosity, in color
+          </button>
+
+          <div class="spark spark-one" aria-hidden="true">✳</div>
+          <div class="spark spark-two" aria-hidden="true">✦</div>
+          <div class="spark spark-three" aria-hidden="true">✧</div>
+        </div>
+
+        <a class="scroll-cue" href="#work"><span></span> Scroll to explore</a>
+      </section>
+
+      <!-- Kinetic Marquee -->
+      <section class="marquee-section" aria-label="Studio disciplines">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Brand Worlds</span><span class="marquee-star">✦</span>
+            <span>Digital Places</span><span class="marquee-star">✳</span>
+            <span>Art Direction</span><span class="marquee-star">✦</span>
+            <span>Motion Systems</span><span class="marquee-star">✳</span>
+            <span>Interactive Craft</span><span class="marquee-star">✦</span>
+            <span>Naming &amp; Strategy</span><span class="marquee-star">✳</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span>Brand Worlds</span><span class="marquee-star">✦</span>
+            <span>Digital Places</span><span class="marquee-star">✳</span>
+            <span>Art Direction</span><span class="marquee-star">✦</span>
+            <span>Motion Systems</span><span class="marquee-star">✳</span>
+            <span>Interactive Craft</span><span class="marquee-star">✦</span>
+            <span>Naming &amp; Strategy</span><span class="marquee-star">✳</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work Section -->
+      <section class="work-section section-shell" id="work">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">A few recent favorites</p>
+            <h2>Made with <span class="serif-word">feeling.</span></h2>
+          </div>
+
+          <div class="work-controls">
+            <div class="filter-pills" role="tablist" aria-label="Filter projects by discipline">
+              <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+                All <span class="pill-count">4</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="brand">
+                Brand
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="digital">
+                Digital
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="identity">
+                Identity
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="strategy">
+                Strategy
+              </button>
+            </div>
+            <button class="text-link" type="button" data-open-inquiry>
+              Have a project in mind? <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="project-grid">
+          <button
+            class="project-card project-large reveal"
+            type="button"
+            data-project="solace"
+            data-tags="brand digital"
+            aria-label="Open Solace House case study"
+          >
+            <div class="project-visual visual-solace tilt-card">
+              <div class="card-glare" aria-hidden="true"></div>
+              <div class="solace-sun"></div>
+              <div class="solace-arch"></div>
+              <div class="solace-horizon"></div>
+              <span class="visual-wordmark">solace<span>house</span></span>
+              <span class="project-badge">Featured · 2025</span>
+              <span class="project-open" aria-hidden="true">↗</span>
+              <span class="project-hover-pill">View case study</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Solace House</h3>
+                <p>A slower kind of stay — hospitality brand &amp; booking sanctuary.</p>
+              </div>
+              <span class="project-tag-label">Brand · Digital</span>
+            </div>
+          </button>
+
+          <button
+            class="project-card reveal"
+            type="button"
+            data-project="objects"
+            data-tags="identity"
+            aria-label="Open Objects for Objects case study"
+          >
+            <div class="project-visual visual-objects tilt-card">
+              <div class="card-glare" aria-hidden="true"></div>
+              <span class="object-type">O / O</span>
+              <div class="object-shape shape-one"></div>
+              <div class="object-shape shape-two"></div>
+              <div class="object-shape shape-three"></div>
+              <span class="project-open" aria-hidden="true">↗</span>
+              <span class="project-hover-pill">View case study</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Objects for Objects</h3>
+                <p>Useful things, beautifully odd.</p>
+              </div>
+              <span class="project-tag-label">Identity</span>
+            </div>
+          </button>
+
+          <button
+            class="project-card reveal"
+            type="button"
+            data-project="goodwell"
+            data-tags="strategy brand"
+            aria-label="Open Goodwell case study"
+          >
+            <div class="project-visual visual-goodwell tilt-card">
+              <div class="card-glare" aria-hidden="true"></div>
+              <span class="goodwell-star">✳</span>
+              <span class="goodwell-name">goodwell</span>
+              <span class="goodwell-note">A brighter<br />kind of daily.</span>
+              <span class="project-open" aria-hidden="true">↗</span>
+              <span class="project-hover-pill">View case study</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Goodwell</h3>
+                <p>Little rituals, better days.</p>
+              </div>
+              <span class="project-tag-label">Strategy · Brand</span>
+            </div>
+          </button>
+
+          <button
+            class="project-card project-large reveal"
+            type="button"
+            data-project="vesper"
+            data-tags="digital identity"
+            aria-label="Open Vesper Audio case study"
+          >
+            <div class="project-visual visual-vesper tilt-card">
+              <div class="card-glare" aria-hidden="true"></div>
+              <div class="vesper-waves" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="vesper-orb"></div>
+              <span class="vesper-wordmark">VESPER <span>audio</span></span>
+              <span class="vesper-tag">Spatial Sound · WebGL Experience</span>
+              <span class="project-open" aria-hidden="true">↗</span>
+              <span class="project-hover-pill">View case study</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>Vesper Audio</h3>
+                <p>Listening instruments sculpted for deep focus &amp; tactile warmth.</p>
+              </div>
+              <span class="project-tag-label">Digital · Identity</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Studio Section -->
+      <section class="studio-section section-shell" id="studio">
+        <div class="studio-art reveal tilt-card" id="studio-art">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="studio-disc" id="studio-disc"></div>
+          <div class="studio-orbit"></div>
+          <div class="studio-orbit studio-orbit-secondary"></div>
+          <span class="studio-caption">A little off-center<br />is right where we like it.</span>
+          <button class="studio-remix-btn" type="button" id="remix-disc-btn">
+            <span class="spin-icon" aria-hidden="true">✳</span> Remix aura
+          </button>
+        </div>
+
+        <div class="studio-copy reveal">
+          <p class="eyebrow">Small by design. Big on heart.</p>
+          <h2>Good work starts with <span class="serif-word">good questions.</span></h2>
+          <p>
+            We’re an independent crew of thinkers, makers, and friendly overthinkers. We partner with people building something meaningful—and help them make it matter to more people.
+          </p>
+
+          <!-- Interactive Studio Values Tabs -->
+          <div class="studio-tabs" role="tablist" aria-label="Studio principles">
+            <button class="studio-tab is-active" type="button" role="tab" aria-selected="true" data-principle="curiosity">
+              01 Curiosity
+            </button>
+            <button class="studio-tab" type="button" role="tab" aria-selected="false" data-principle="craft">
+              02 Craft
+            </button>
+            <button class="studio-tab" type="button" role="tab" aria-selected="false" data-principle="momentum">
+              03 Momentum
+            </button>
+          </div>
+          <p class="studio-tab-panel" id="principle-panel">
+            We ask the weird, obvious, and brave questions early—before opening a single artboard—so the final direction feels inevitable.
+          </p>
+
+          <div class="studio-cta-row">
+            <button class="button button-outline magnetic" type="button" data-open-reel>
+              <span>Inside our manifesto</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+            <button class="text-link" type="button" data-open-inquiry>
+              Work with us <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="studio-numbers">
+            <div>
+              <strong class="count-up" data-target="8" data-pad="2">08</strong>
+              <span>years making<br />things matter</span>
+            </div>
+            <div>
+              <strong class="count-up" data-target="34" data-pad="2">34</strong>
+              <span>good people<br />we’ve met along the way</span>
+            </div>
+            <div>
+              <strong class="count-up" data-target="12" data-pad="2">12</strong>
+              <span>countries<br />we’ve worked across</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services-section" id="services">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">What we bring to the table</p>
+              <h2>Thoughtful by nature.<br /><span class="serif-word">Fearless by design.</span></h2>
+            </div>
+            <p class="services-intro">
+              Click any capability below to explore deliverables, timelines, and start a conversation tailored to your goals.
+            </p>
+          </div>
+
+          <div class="service-list" id="service-list">
+            <article class="service-item reveal is-expanded" data-service="Brand worlds">
+              <button class="service-trigger" type="button" aria-expanded="true">
+                <span class="service-index">01</span>
+                <h3>Brand worlds</h3>
+                <p>Strategy, identity, naming, and all the little details that make a brand feel like you.</p>
+                <span class="service-arrow" aria-hidden="true">+</span>
+              </button>
+              <div class="service-details">
+                <div class="service-details-inner">
+                  <div class="deliverable-tags">
+                    <span>Positioning &amp; Naming</span>
+                    <span>Visual Identity</span>
+                    <span>Custom Typography</span>
+                    <span>Brand Guidelines</span>
+                    <span>Art Direction</span>
+                  </div>
+                  <div class="service-meta">
+                    <span class="timeline-chip">Typical rhythm: 4–8 weeks</span>
+                    <button class="button button-mini" type="button" data-inquire-service="Brand worlds">
+                      Inquire about Brand worlds ↗
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-item reveal" data-service="Digital places">
+              <button class="service-trigger" type="button" aria-expanded="false">
+                <span class="service-index">02</span>
+                <h3>Digital places</h3>
+                <p>Websites and experiences with a clear point of view—and a reason to stick around.</p>
+                <span class="service-arrow" aria-hidden="true">+</span>
+              </button>
+              <div class="service-details">
+                <div class="service-details-inner">
+                  <div class="deliverable-tags">
+                    <span>Editorial Web Design</span>
+                    <span>Interactive Storytelling</span>
+                    <span>Design Systems</span>
+                    <span>Frontend Craft</span>
+                    <span>E-Commerce</span>
+                  </div>
+                  <div class="service-meta">
+                    <span class="timeline-chip">Typical rhythm: 5–10 weeks</span>
+                    <button class="button button-mini" type="button" data-inquire-service="Digital places">
+                      Inquire about Digital places ↗
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-item reveal" data-service="Good things">
+              <button class="service-trigger" type="button" aria-expanded="false">
+                <span class="service-index">03</span>
+                <h3>Good things</h3>
+                <p>Campaigns, packaging, art direction, and the unexpected ideas in between.</p>
+                <span class="service-arrow" aria-hidden="true">+</span>
+              </button>
+              <div class="service-details">
+                <div class="service-details-inner">
+                  <div class="deliverable-tags">
+                    <span>Tactile Packaging</span>
+                    <span>Launch Campaigns</span>
+                    <span>3D &amp; Print Objects</span>
+                    <span>Editorial Books</span>
+                  </div>
+                  <div class="service-meta">
+                    <span class="timeline-chip">Typical rhythm: 3–6 weeks</span>
+                    <button class="button button-mini" type="button" data-inquire-service="Good things">
+                      Inquire about Good things ↗
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-item reveal" data-service="Motion & Systems">
+              <button class="service-trigger" type="button" aria-expanded="false">
+                <span class="service-index">04</span>
+                <h3>Motion &amp; Systems</h3>
+                <p>Choreographed interactions, brand motion languages, and tactile micro-moments.</p>
+                <span class="service-arrow" aria-hidden="true">+</span>
+              </button>
+              <div class="service-details">
+                <div class="service-details-inner">
+                  <div class="deliverable-tags">
+                    <span>Motion Identity</span>
+                    <span>Micro-interactions</span>
+                    <span>Kinetic Type</span>
+                    <span>Launch Films</span>
+                  </div>
+                  <div class="service-meta">
+                    <span class="timeline-chip">Typical rhythm: 2–5 weeks</span>
+                    <button class="button button-mini" type="button" data-inquire-service="Motion & Systems">
+                      Inquire about Motion &amp; Systems ↗
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process & Client Notes Section -->
+      <section class="rhythm-section section-shell" id="process">
+        <div class="rhythm-grid">
+          <div class="process-box reveal">
+            <p class="eyebrow">How we work</p>
+            <h2>Four steps from <span class="serif-word">spark to launch.</span></h2>
+
+            <div class="process-steps" role="tablist" aria-label="Studio process steps">
+              <button class="process-step is-active" type="button" role="tab" aria-selected="true" data-step="0">
+                <span>01</span> Listen
+              </button>
+              <button class="process-step" type="button" role="tab" aria-selected="false" data-step="1">
+                <span>02</span> Explore
+              </button>
+              <button class="process-step" type="button" role="tab" aria-selected="false" data-step="2">
+                <span>03</span> Craft
+              </button>
+              <button class="process-step" type="button" role="tab" aria-selected="false" data-step="3">
+                <span>04</span> Launch
+              </button>
+            </div>
+
+            <div class="process-progress-track" aria-hidden="true">
+              <span class="process-progress-fill" id="process-progress-fill"></span>
+            </div>
+
+            <div class="process-card" id="process-card">
+              <h3 id="process-title">Deep listening &amp; sharp framing</h3>
+              <p id="process-desc">
+                We start with founder conversations, cultural research, and honest audits to uncover the emotional truth only your brand can own.
+              </p>
+              <span class="process-output" id="process-output">Output: Creative brief · Brand territory map</span>
+            </div>
+          </div>
+
+          <div class="notes-box reveal">
+            <div class="notes-header">
+              <p class="eyebrow">Words from friends</p>
+              <div class="notes-nav">
+                <button class="circle-btn" type="button" id="prev-note" aria-label="Previous testimonial">←</button>
+                <button class="circle-btn" type="button" id="next-note" aria-label="Next testimonial">→</button>
+              </div>
+            </div>
+
+            <blockquote class="note-quote" id="note-quote">
+              “Aether turned a fuzzy napkin sketch into a world our guests fall in love with before they even step through the door.”
+            </blockquote>
+
+            <div class="note-footer">
+              <div>
+                <strong id="note-author">Clara Vance</strong>
+                <span id="note-role">Founder, Solace House</span>
+              </div>
+              <div class="note-dots" id="note-dots" role="tablist" aria-label="Testimonial selector">
+                <button class="note-dot is-active" type="button" data-note="0" aria-label="Quote 1"></button>
+                <button class="note-dot" type="button" data-note="1" aria-label="Quote 2"></button>
+                <button class="note-dot" type="button" data-note="2" aria-label="Quote 3"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section section-shell" id="contact">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <p class="eyebrow reveal"><span class="status-dot"></span> Currently open for select projects</p>
+        <h2 class="reveal">Something good<br />starts <span class="serif-word">right here.</span></h2>
+
+        <div class="contact-actions reveal">
+          <button class="button button-primary magnetic" type="button" data-open-inquiry>
+            <span>Tell us what you’re dreaming up</span>
+            <span class="btn-icon" aria-hidden="true">↗</span>
+          </button>
+
+          <button class="button button-glass" type="button" id="copy-email-btn">
+            <span>Copy hello@aether.studio</span>
+            <span aria-hidden="true">⧉</span>
+          </button>
+        </div>
+
+        <div class="social-pills reveal">
+          <a class="social-pill" href="mailto:hello@aether.studio">Email directly ↗</a>
+          <button class="social-pill" type="button" data-inquire-service="15-min discovery call">Book 15m intro ↗</button>
+          <button class="social-pill" type="button" data-open-reel>Studio Reel ✦</button>
+          <a class="social-pill" href="#work">Case Studies ↑</a>
+        </div>
+
+        <div class="contact-bottom reveal">
+          <span>hello@aether.studio</span>
+          <span id="studio-clock">Brooklyn · Everywhere</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>aether<span class="brand-light">studio</span></span>
+      </a>
+      <p>Made with intention, and a little bit of wonder.</p>
+      <div class="footer-right">
+        <span>© 2026 Aether Studio</span>
+        <button class="back-to-top" type="button" id="back-to-top" aria-label="Scroll back to top">
+          Top ↑
+        </button>
+      </div>
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+      <div class="modal-panel modal-project">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close modal">✕</button>
+        <div class="modal-banner" id="modal-project-banner"></div>
+        <div class="modal-body">
+          <div class="modal-meta-row">
+            <span class="eyebrow" id="modal-project-category">Brand · Digital</span>
+            <span class="modal-year" id="modal-project-year">2025</span>
+          </div>
+          <h3 id="modal-project-title">Solace House</h3>
+          <p class="modal-lead" id="modal-project-summary"></p>
+
+          <div class="modal-stats" id="modal-project-stats"></div>
+
+          <div class="modal-columns">
+            <div>
+              <p class="eyebrow">Deliverables</p>
+              <div class="deliverable-tags" id="modal-project-deliverables"></div>
+            </div>
+            <div>
+              <p class="eyebrow">Color Palette <span class="palette-hint">(tap to copy)</span></p>
+              <div class="palette-swatches" id="modal-project-palette"></div>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="button button-primary magnetic" type="button" id="modal-start-similar">
+              <span>Start a similar project</span>
+              <span class="btn-icon" aria-hidden="true">↗</span>
+            </button>
+            <button class="button button-outline" type="button" data-close-modal>Back to work</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Inquiry Modal -->
+    <div class="modal-backdrop" id="inquiry-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="inquiry-title">
+      <div class="modal-panel modal-inquiry">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close modal">✕</button>
+
+        <div id="inquiry-form-view">
+          <p class="eyebrow"><span class="status-dot"></span> New Project Inquiry</p>
+          <h3 id="inquiry-title">Let’s build something <span class="serif-word">memorable.</span></h3>
+          <p class="modal-sub">Pick what you’re exploring and drop a quick note—we reply within 24 hours.</p>
+
+          <form id="inquiry-form" novalidate>
+            <div class="form-group">
+              <label class="form-label">What are we making together?</label>
+              <div class="chip-group" id="inquiry-services">
+                <button class="choice-chip is-selected" type="button" data-value="Brand worlds">Brand worlds</button>
+                <button class="choice-chip" type="button" data-value="Digital places">Digital places</button>
+                <button class="choice-chip" type="button" data-value="Good things">Good things</button>
+                <button class="choice-chip" type="button" data-value="Motion & Systems">Motion &amp; Systems</button>
+                <button class="choice-chip" type="button" data-value="15-min discovery call">Discovery call</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Estimated investment</label>
+              <div class="chip-group single-select" id="inquiry-budget">
+                <button class="choice-chip" type="button" data-value="$10k–$20k">$10k–$20k</button>
+                <button class="choice-chip is-selected" type="button" data-value="$20k–$45k">$20k–$45k</button>
+                <button class="choice-chip" type="button" data-value="$45k+">$45k+</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="client-name">Your name</label>
+                <input id="client-name" type="text" placeholder="Maya Lin" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="client-email">Email</label>
+                <input id="client-email" type="email" placeholder="maya@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="client-brief">Tell us about the spark</label>
+              <textarea id="client-brief" rows="3" placeholder="Timeline, goals, or wildest hopes..."></textarea>
+            </div>
+
+            <div class="modal-actions">
+              <button class="button button-primary magnetic" type="submit">
+                <span>Send inquiry</span>
+                <span class="btn-icon" aria-hidden="true">↗</span>
+              </button>
+              <button class="button button-outline" type="button" id="modal-copy-email">Copy email instead</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="inquiry-success" id="inquiry-success" hidden>
+          <div class="success-orb" aria-hidden="true">✦</div>
+          <h3>Message received with <span class="serif-word">wonder.</span></h3>
+          <p id="success-summary">Thank you! Aria and the studio team will reach out shortly.</p>
+          <button class="button button-primary" type="button" data-close-modal>Back to studio</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Studio Reel / Manifesto Modal -->
+    <div class="modal-backdrop" id="reel-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reel-title">
+      <div class="modal-panel modal-reel">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close modal">✕</button>
+        <div class="reel-stage" id="reel-stage">
+          <div class="reel-aura"></div>
+          <div class="reel-rings" aria-hidden="true"><span></span><span></span></div>
+          <p class="eyebrow" id="reel-kicker">Scene 01 / 04 · Aether Manifesto</p>
+          <h3 id="reel-title">Design should make people <span class="serif-word">feel something.</span></h3>
+          <p class="reel-copy" id="reel-copy">
+            Behind every pixel and tactile edge is a quiet conviction: utility without soul is forgettable.
+          </p>
+        </div>
+        <div class="reel-controls">
+          <div class="reel-progress">
+            <button class="reel-bar is-active" type="button" data-scene="0" aria-label="Scene 1"><span></span></button>
+            <button class="reel-bar" type="button" data-scene="1" aria-label="Scene 2"><span></span></button>
+            <button class="reel-bar" type="button" data-scene="2" aria-label="Scene 3"><span></span></button>
+            <button class="reel-bar" type="button" data-scene="3" aria-label="Scene 4"><span></span></button>
+          </div>
+          <div class="reel-buttons">
+            <button class="button button-glass" type="button" id="reel-play-toggle">Pause ❚❚</button>
+            <button class="button button-primary" type="button" id="reel-next-btn">Next scene →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
